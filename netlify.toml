@@ -7,31 +7,31 @@
 
 [[redirects]]
   from = "/2012/12/integrer-highcharts-a-du-php-csv"
-  to = "/integrer-highcharts-a-du-php-csv"
+  to = "/integrer-highcharts-a-du-php-csv/"
   status = 301
   force = false
 
 [[redirects]]
   from = "/2012/08/generer-des-graphiques-avec-highcharts-et-codeigniter"
-  to = "/integrer-highcharts-a-du-php-csv"
+  to = "/integrer-highcharts-a-du-php-csv/"
   status = 301
   force = false
 
 [[redirects]]
   from = "/generer-des-graphiques-avec-highcharts-et-codeigniter"
-  to = "/integrer-highcharts-a-du-php-csv"
+  to = "/integrer-highcharts-a-du-php-csv/"
   status = 301
   force = false
 
 [[redirects]]
   from = "/sauvegarder-ses-donnees-dans-dropbox-avec-mysqldump"
-  to = "/sauvegarder-ses-donnees-en-2026"
+  to = "/sauvegarder-ses-donnees-en-2026/"
   status = 301
   force = false
 
 [[redirects]]
   from = "/2015/12/sauvegarder-ses-donnees-dans-dropbox-avec-mysqldump"
-  to = "/sauvegarder-ses-donnees-en-2026"
+  to = "/sauvegarder-ses-donnees-en-2026/"
   status = 301
   force = false
 
@@ -40,6 +40,18 @@
   to = "/"
   status = 301
   force = false
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*/index.html"
+  to = "/:splat/"
+  status = 301
+  force = true
 [build.environment]
   HUGO_VERSION = "0.162.1"
   NODE_VERSION = "22"
